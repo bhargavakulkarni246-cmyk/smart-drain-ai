@@ -1,0 +1,67 @@
+// Comprehensive Bengaluru Main Buildings, Transit Hubs, Tech Parks, Lakes, and High-Risk Flood Zones
+export const BENGALURU_PLACES = [
+  // Civic & Main Buildings
+  { id: "bld-vidhana", name: "Vidhana Soudha", area: "Central Bengaluru", category: "Building", riskTag: "CIVIC LANDMARK", lat: 12.9796, lon: 77.5907, nearestDrain: "BLR-15" },
+  { id: "bld-highcourt", name: "High Court of Karnataka (Attara Kacheri)", area: "Cubbon Park", category: "Building", riskTag: "CIVIC LANDMARK", lat: 12.9778, lon: 77.5924, nearestDrain: "BLR-15" },
+  { id: "bld-vikasa", name: "Vikasa Soudha", area: "Ambedkar Veedhi", category: "Building", riskTag: "CIVIC LANDMARK", lat: 12.9781, lon: 77.5898, nearestDrain: "BLR-15" },
+  { id: "bld-bbmp", name: "BBMP Head Office (Hudson Circle)", area: "Hudson Circle", category: "Building", riskTag: "FLOOD-PRONE", lat: 12.9665, lon: 77.5872, nearestDrain: "BLR-05" },
+  { id: "bld-townhall", name: "Sir Puttanna Chetty Town Hall", area: "JC Road", category: "Building", riskTag: "FLOOD-PRONE", lat: 12.9636, lon: 77.5858, nearestDrain: "BLR-04" },
+  { id: "bld-ubcity", name: "UB City & Vittal Mallya Rd", area: "Ashok Nagar", category: "Building", riskTag: "CIVIC LANDMARK", lat: 12.9716, lon: 77.5960, nearestDrain: "BLR-05" },
+  { id: "bld-chinnaswamy", name: "M. Chinnaswamy Stadium", area: "MG Road / Cubbon", category: "Building", riskTag: "CIVIC LANDMARK", lat: 12.9788, lon: 77.5996, nearestDrain: "BLR-15" },
+  { id: "bld-palace", name: "Bengaluru Palace", area: "Vasanth Nagar", category: "Building", riskTag: "CIVIC LANDMARK", lat: 12.9988, lon: 77.5921, nearestDrain: "BLR-06" },
+  { id: "bld-iskcon", name: "ISKCON Temple & World Trade Center", area: "Rajajinagar / Yeshwanthpur", category: "Building", riskTag: "CIVIC LANDMARK", lat: 13.0098, lon: 77.5511, nearestDrain: "BLR-06" },
+  { id: "bld-nimhans", name: "NIMHANS Hospital", area: "Hosur Road / Wilson Garden", category: "Building", riskTag: "FLOOD-PRONE", lat: 12.9403, lon: 77.5964, nearestDrain: "BLR-05" },
+  { id: "bld-victoria", name: "Victoria Hospital & BMCRI", area: "KR Market", category: "Building", riskTag: "FLOOD-PRONE", lat: 12.9632, lon: 77.5738, nearestDrain: "BLR-04" },
+  { id: "bld-stjohns", name: "St. John's Hospital", area: "Koramangala", category: "Building", riskTag: "HIGH-RISK FLOOD ZONE", lat: 12.9293, lon: 77.6203, nearestDrain: "BLR-07" },
+  { id: "bld-manipal", name: "Manipal Hospital (Old Airport Rd)", area: "HAL / Domlur", category: "Building", riskTag: "FLOOD-PRONE", lat: 12.9585, lon: 77.6488, nearestDrain: "BLR-10" },
+  { id: "bld-bmsce", name: "BMS College of Engineering (BMSCE)", area: "Basavanagudi", category: "Building", riskTag: "FLOOD-PRONE", lat: 12.9410, lon: 77.5655, nearestDrain: "BSG-01" },
+  { id: "bld-iisc", name: "IISc Bengaluru Campus", area: "Malleshwaram", category: "Building", riskTag: "CIVIC LANDMARK", lat: 13.0219, lon: 77.5671, nearestDrain: "BLR-06" },
+  { id: "bld-iimb", name: "IIM Bangalore", area: "Bannerghatta Road", category: "Building", riskTag: "CIVIC LANDMARK", lat: 12.8957, lon: 77.6022, nearestDrain: "BLR-14" },
+  { id: "bld-lalbagh", name: "Lalbagh Glass House & Botanical Garden", area: "Lalbagh", category: "Building", riskTag: "FLOOD-PRONE", lat: 12.9507, lon: 77.5848, nearestDrain: "BSG-03" },
+  { id: "bld-cubbon", name: "Cubbon Park Central Pavilion", area: "Central Bengaluru", category: "Building", riskTag: "CIVIC LANDMARK", lat: 12.9764, lon: 77.5929, nearestDrain: "BLR-15" },
+
+  // Major Transit Hubs
+  { id: "trn-majestic", name: "Kempegowda Bus Station (Majestic)", area: "Majestic", category: "Transit", riskTag: "HIGH-RISK FLOOD ZONE", lat: 12.9767, lon: 77.5713, nearestDrain: "BLR-04" },
+  { id: "trn-ksr", name: "KSR Bengaluru City Railway Station", area: "Majestic West", category: "Transit", riskTag: "FLOOD-PRONE", lat: 12.9781, lon: 77.5697, nearestDrain: "BLR-04" },
+  { id: "trn-ypr", name: "Yeshwanthpur Railway Junction", area: "Yeshwanthpur", category: "Transit", riskTag: "FLOOD-PRONE", lat: 13.0235, lon: 77.5504, nearestDrain: "BLR-06" },
+  { id: "trn-bypl", name: "Baiyappanahalli & Sir M. Visvesvaraya Terminal", area: "Baiyappanahalli", category: "Transit", riskTag: "FLOOD-PRONE", lat: 12.9963, lon: 77.6531, nearestDrain: "BLR-10" },
+  { id: "trn-hal", name: "HAL Old Airport", area: "HAL / Marathahalli", category: "Transit", riskTag: "FLOOD-PRONE", lat: 12.9500, lon: 77.6682, nearestDrain: "BLR-17" },
+
+  // Tech Parks & IT Corridors
+  { id: "tp-manyata", name: "Manyata Tech Park", area: "Nagawara / ORR", category: "Tech Park", riskTag: "HIGH-RISK FLOOD ZONE", lat: 13.0458, lon: 77.6203, nearestDrain: "BLR-18" },
+  { id: "tp-ecospace", name: "RMZ Ecospace & Bellandur Tech Belt", area: "Bellandur ORR", category: "Tech Park", riskTag: "HIGH-RISK FLOOD ZONE", lat: 12.9279, lon: 77.6762, nearestDrain: "BLR-09" },
+  { id: "tp-ecoworld", name: "RMZ Ecoworld & Embassy TechVillage", area: "Devarabeesanahalli ORR", category: "Tech Park", riskTag: "HIGH-RISK FLOOD ZONE", lat: 12.9228, lon: 77.6844, nearestDrain: "BLR-09" },
+  { id: "tp-bagmane", name: "Bagmane Tech Park", area: "CV Raman Nagar", category: "Tech Park", riskTag: "FLOOD-PRONE", lat: 12.9803, lon: 77.6612, nearestDrain: "BLR-10" },
+  { id: "tp-itpl", name: "ITPL (International Tech Park Bangalore)", area: "Whitefield", category: "Tech Park", riskTag: "FLOOD-PRONE", lat: 12.9855, lon: 77.7366, nearestDrain: "BLR-11" },
+  { id: "tp-ecity", name: "Electronic City Phase 1 Hub", area: "Electronic City", category: "Tech Park", riskTag: "FLOOD-PRONE", lat: 12.8452, lon: 77.6602, nearestDrain: "BLR-08" },
+
+  // Notorious High-Risk & Flood-Prone Hotspots
+  { id: "fld-silkboard", name: "Central Silk Board Junction (High-Risk Flood Zone)", area: "Silk Board / HSR", category: "Flood Hotspot", riskTag: "HIGH-RISK FLOOD ZONE", lat: 12.9177, lon: 77.6238, nearestDrain: "BLR-08" },
+  { id: "fld-koramangala", name: "Koramangala 4th Block & Sony World / Ejipura", area: "Koramangala", category: "Flood Hotspot", riskTag: "HIGH-RISK FLOOD ZONE", lat: 12.9352, lon: 77.6245, nearestDrain: "BLR-07" },
+  { id: "fld-krmarket", name: "KR Market & City Market Underpass", area: "KR Market", category: "Flood Hotspot", riskTag: "HIGH-RISK FLOOD ZONE", lat: 12.9634, lon: 77.5756, nearestDrain: "BLR-04" },
+  { id: "fld-shivananda", name: "Shivananda Circle Railway Underpass", area: "Race Course / Seshadripuram", category: "Flood Hotspot", riskTag: "HIGH-RISK FLOOD ZONE", lat: 12.9852, lon: 77.5798, nearestDrain: "BLR-06" },
+  { id: "fld-windsor", name: "Windsor Manor / Sankey Underpass", area: "Vasanth Nagar", category: "Flood Hotspot", riskTag: "HIGH-RISK FLOOD ZONE", lat: 12.9935, lon: 77.5855, nearestDrain: "BLR-06" },
+  { id: "fld-okalipuram", name: "Okalipuram & Srirampura Underpass", area: "Okalipuram", category: "Flood Hotspot", riskTag: "HIGH-RISK FLOOD ZONE", lat: 12.9830, lon: 77.5618, nearestDrain: "BLR-04" },
+  { id: "fld-madiwala", name: "Madiwala & BTM Lake Spillway", area: "Madiwala / BTM", category: "Flood Hotspot", riskTag: "HIGH-RISK FLOOD ZONE", lat: 12.9166, lon: 77.6101, nearestDrain: "BLR-14" },
+  { id: "fld-marathahalli", name: "Marathahalli Bridge & Underpass", area: "Marathahalli ORR", category: "Flood Hotspot", riskTag: "HIGH-RISK FLOOD ZONE", lat: 12.9569, lon: 77.7011, nearestDrain: "BLR-17" },
+  { id: "fld-horamavu", name: "Horamavu & Sai Layout Flood Zone", area: "Horamavu / Hennur", category: "Flood Hotspot", riskTag: "HIGH-RISK FLOOD ZONE", lat: 13.0258, lon: 77.6562, nearestDrain: "BLR-18" },
+  { id: "fld-hennur", name: "Hennur Cross & Kalyan Nagar Valley", area: "Hennur / ORR", category: "Flood Hotspot", riskTag: "FLOOD-PRONE", lat: 13.0294, lon: 77.6388, nearestDrain: "BLR-18" },
+  { id: "fld-nayandahalli", name: "Nayandahalli / Mysore Rd Vrishabhavathi Drain", area: "Nayandahalli / West", category: "Flood Hotspot", riskTag: "HIGH-RISK FLOOD ZONE", lat: 12.9424, lon: 77.5234, nearestDrain: "BLR-20" },
+  { id: "fld-kengeri", name: "Kengeri Satellite Town & Vrishabhavathi Basin", area: "Kengeri", category: "Flood Hotspot", riskTag: "FLOOD-PRONE", lat: 12.9077, lon: 77.4820, nearestDrain: "BLR-20" },
+  { id: "fld-hebbal", name: "Hebbal Flyover & Nagawara Junction", area: "Hebbal", category: "Flood Hotspot", riskTag: "HIGH-RISK FLOOD ZONE", lat: 13.0358, lon: 77.5970, nearestDrain: "BLR-12" },
+  { id: "fld-yelahanka", name: "Yelahanka Old Town & Kogilu Cross", area: "Yelahanka", category: "Flood Hotspot", riskTag: "FLOOD-PRONE", lat: 13.1007, lon: 77.5963, nearestDrain: "BLR-19" },
+  { id: "fld-gandhibazaar", name: "Gandhi Bazaar & Bugle Rock", area: "Basavanagudi", category: "Flood Hotspot", riskTag: "FLOOD-PRONE", lat: 12.9435, lon: 77.5732, nearestDrain: "BSG-02" },
+  { id: "fld-jayanagar", name: "Jayanagar 4th Block & South End Circle", area: "Jayanagar", category: "Flood Hotspot", riskTag: "FLOOD-PRONE", lat: 12.9298, lon: 77.5835, nearestDrain: "BLR-13" },
+  { id: "fld-indiranagar", name: "Indiranagar 100ft Rd & Domlur Flyover", area: "Indiranagar", category: "Flood Hotspot", riskTag: "FLOOD-PRONE", lat: 12.9784, lon: 77.6408, nearestDrain: "BLR-10" },
+  { id: "fld-shantinagar", name: "Shantinagar & Wilson Garden", area: "Shantinagar", category: "Flood Hotspot", riskTag: "FLOOD-PRONE", lat: 12.9550, lon: 77.5960, nearestDrain: "BLR-05" },
+  { id: "fld-shivajinagar", name: "Shivajinagar & Russell Market", area: "Shivajinagar", category: "Flood Hotspot", riskTag: "FLOOD-PRONE", lat: 12.9857, lon: 77.6057, nearestDrain: "BLR-16" },
+  { id: "fld-malleshwaram", name: "Malleshwaram 8th & 18th Cross", area: "Malleshwaram", category: "Flood Hotspot", riskTag: "FLOOD-PRONE", lat: 13.0068, lon: 77.5692, nearestDrain: "BLR-06" },
+
+  // Major Stormwater Lakes & Valley Sinks
+  { id: "lak-bellandur", name: "Bellandur Lake Spillway", area: "Bellandur", category: "Lake", riskTag: "HIGH-RISK FLOOD ZONE", lat: 12.9365, lon: 77.6685, nearestDrain: "BLR-09" },
+  { id: "lak-varthur", name: "Varthur Lake & Kodi Outlet", area: "Varthur / Whitefield", category: "Lake", riskTag: "HIGH-RISK FLOOD ZONE", lat: 12.9464, lon: 77.7375, nearestDrain: "BLR-17" },
+  { id: "lak-ulsoor", name: "Ulsoor (Halasuru) Lake", area: "Ulsoor", category: "Lake", riskTag: "FLOOD-PRONE", lat: 12.9825, lon: 77.6194, nearestDrain: "BLR-16" },
+  { id: "lak-hebbal", name: "Hebbal Lake Basin", area: "Hebbal", category: "Lake", riskTag: "FLOOD-PRONE", lat: 13.0462, lon: 77.5869, nearestDrain: "BLR-12" },
+  { id: "lak-sankey", name: "Sankey Tank Basin", area: "Sadashivanagar", category: "Lake", riskTag: "CIVIC LANDMARK", lat: 13.0110, lon: 77.5729, nearestDrain: "BLR-06" },
+  { id: "lak-madiwala", name: "Madiwala Lake", area: "BTM Layout", category: "Lake", riskTag: "HIGH-RISK FLOOD ZONE", lat: 12.9056, lon: 77.6186, nearestDrain: "BLR-14" },
+];
